@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <appSettings>
+    <add key="ChusenDsn" value="dsnchusen" />
+    <add key="ChusenUser" value="YOUR_USER" />
+    <add key="ChusenPassword" value="YOUR_PASSWORD" />
+    <add key="Chusen2Dsn" value="dsnchusen2" />
+    <add key="Chusen2User" value="YOUR_USER" />
+    <add key="Chusen2Password" value="YOUR_PASSWORD" />
+    <add key="Cn2Dsn" value="dsnchusen" />
+    <add key="Cn2User" value="YOUR_USER" />
+    <add key="Cn2Password" value="YOUR_PASSWORD" />
+    <add key="ShuffleLunchServerName" value="http://YOUR_SERVER/ShuffleLunch/" />
+  </appSettings>
+  <startup>
+    <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5.1" />
+  </startup>
+</configuration>

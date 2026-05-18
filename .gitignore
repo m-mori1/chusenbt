@@ -1,0 +1,20 @@
+# Local secrets and machine-specific settings
+app.config
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Visual Studio local state
+.vs/
+
+# Logs and generated files
+*.log
+*.pdb
+*.cache
+
+# Windows generated files
+Thumbs.db
+Desktop.ini
